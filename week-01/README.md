@@ -23,4 +23,4 @@ Saved in [workspace_structure.txt](workspace_structure.txt).
 
 ![tree output](screenshots/tree-output.png)
 
-## Validation checklist# Week 01 — Weekly Task
+## Validation checklist
